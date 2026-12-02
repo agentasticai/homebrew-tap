@@ -2,8 +2,7 @@ cask "dev" do
   version "0.20.0"
   sha256 "61d2b6a3534ab8da58b8aa5a70435447971ad434d6848ed3e6fa770e2675a51c"
 
-  url "https://releases.agentastic.ai/agentasticdev/Agentastic.dev-#{version}.dmg",
-      verified: "releases.agentastic.ai/agentasticdev/"
+  url "https://releases.agentastic.ai/agentasticdev/Agentastic.dev-#{version}.dmg"
   name "Agentastic.dev"
   desc "Native macOS code editor"
   homepage "https://www.agentastic.dev"
