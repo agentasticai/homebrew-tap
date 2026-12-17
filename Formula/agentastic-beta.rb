@@ -4,10 +4,10 @@
 class AgentasticBeta < Formula
   desc "Agentastic coding agent CLI (beta channel)"
   homepage "https://www.agentastic.dev"
-  version "0.27.0"
+  version "0.27.1"
   license "Apache-2.0"
 
-  BASE = "https://releases.agentastic.ai/agent/v0.27.0".freeze
+  BASE = "https://releases.agentastic.ai/agent/v0.27.1".freeze
 
   # Homebrew loads every declared conflict, even when it is not installed. Only
   # inspect active kegs so upgrading one trusted train does not require trusting
@@ -21,23 +21,23 @@ class AgentasticBeta < Formula
 
   on_macos do
     on_arm do
-      url "#{BASE}/agentastic-0.27.0-aarch64-apple-darwin.tar.gz"
-      sha256 "cea10a3c49ef1270f4dc13779699cc2a84d894d52182bd0eb7b502dc17121a6d"
+      url "#{BASE}/agentastic-0.27.1-aarch64-apple-darwin.tar.gz"
+      sha256 "43244e19dbf99de9190d4c79c04b08d885dfbfeab0c89f967085fdcca74e57a7"
     end
     on_intel do
-      url "#{BASE}/agentastic-0.27.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fde908b03626af969d27577432ce25dbc0b43c573cf7479d5951d3523fa162e5"
+      url "#{BASE}/agentastic-0.27.1-x86_64-apple-darwin.tar.gz"
+      sha256 "3aa67c49da4e15780813c891755fcef8b6ec9632f362ca6392ecab0c2b722185"
     end
   end
 
   on_linux do
     on_arm do
-      url "#{BASE}/agentastic-0.27.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f1d1c831a68a0b8807c43bce8e87309e1e30ffa49e2ddcb15fc2519bff310fe8"
+      url "#{BASE}/agentastic-0.27.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "530c98fa6cd3fdab7287df869023f1f022b017ee54a37f1e40f386b81aee92e3"
     end
     on_intel do
-      url "#{BASE}/agentastic-0.27.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "09eae9ba384c09408eb5052ae2b1fc6b31df408bc8af28605360798f949292ef"
+      url "#{BASE}/agentastic-0.27.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5c06bb0b32eb76b1bf1aa34ac791da16774026adbc329d2be61ceddd9aa37105"
     end
   end
 
