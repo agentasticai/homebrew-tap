@@ -1,6 +1,6 @@
 cask "dev" do
-  version "0.25.0"
-  sha256 "e4e0284048d51ce5b3b84cbcde3feefeecf367a8bc77c05d4676f3c5d87681f7"
+  version "0.25.1"
+  sha256 "7e58ee03b6cd21d7a956aaa76bbfb33a6b1fec36393594cac21762781937772c"
 
   url "https://releases.agentastic.ai/agentasticdev/Agentastic.dev-#{version}.dmg",
       verified: "releases.agentastic.ai/agentasticdev/"
